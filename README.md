@@ -420,7 +420,7 @@ Graphs
 Dynamic Programming
 ```
 
-**Primary Goal:** Build strong problem-solving fundamentals before moving into advanced DSA.
+**Primary Goal:** Build strong problem-solving fundamentals before moving into the advanced DSA.
 
 ---
 
