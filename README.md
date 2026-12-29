@@ -428,7 +428,7 @@ Dynamic Programming
 
 This repository represents my long-term progress toward becoming a strong Software Engineer.
 
-I am focusing on **consistent practice, understanding concepts deeply, building problem-solving ability, and improving every week.**
+I am focusing on **consistent practice, understanding concepts very deeply, building problem-solving ability, and improving my skills every week.**
 
 > **Learn. Practice. Solve. Review. Repeat. 🚀**
 
